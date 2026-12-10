@@ -4,3 +4,4 @@ dist/
 tools/tapprobe/data/
 tools/tapprobe/tapprobe
 tools/imuprobe/imuprobe
+__pycache__/
