@@ -27,3 +27,6 @@ App macOS per la barra dei menu (Swift/SwiftUI, macOS 14+): tap sul tavolo accan
 - Prove guidate: meglio sessioni passo per passo (mappa del tavolo, "tocca 2 volte qui") a istruzioni lunghe.
 - Repo pubblico: mai dati personali in codice, commenti, commit.
 - Firma con hardened runtime ed entitlement in `Resources/Knock.entitlements` (microfono, Apple Events): da aggiornare se l'app usa una risorsa nuova (calendari, ecc.). build.sh verifica che il flag ci sia.
+- Claude Code (`.claude/`, spiegato in `.claude/README.md`, uguale in tutte le app): guardia privacy prima di ogni
+  modifica e commit, controlli Swift dopo ogni modifica e a fine lavoro, subagent `revisore-swift` da usare prima di
+  consegnare, `/prepara-rilascio`, documentazione Apple via MCP (`sosumi`). Se un hook blocca, correggi; non aggirarlo.
